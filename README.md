@@ -39,10 +39,11 @@ const souyan = {
     ],
 
     building: [
-        "EmCapture",
+        "Conclave",
         "SkyFlix",
         "RuLang",
-        "TDL"
+        "ToDo-List",
+        "SoLMS"
     ]
 };
 
@@ -54,9 +55,9 @@ console.log("Welcome to my GitHub.");
 | Project | Focus |
 | --- | --- |
 | **RuLang** | Exploring programming language design |
-| **EmCapture** | Application development |
+| **Conclave** | Minecraft plugin development |
 | **SkyFlix** | Software project development |
-| **TDL** | Building and experimenting with software |
+| **SoLMS** | Building and experimenting with fullstack |
 
 ### `> tech stack`
 
