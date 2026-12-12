@@ -5,7 +5,7 @@
 <h1 align="center">Hey, I'm Souyan 👋</h1>
 
 <p align="center">
-  <strong>Software Developer · Minecraft Plugin Developer · Builder of RuLang</strong>
+  <strong>Software Developer · Game Developer · Builder of RuLang</strong>
 </p>
 
 <p align="center">
@@ -35,7 +35,8 @@ const souyan = {
         "React",
         "Go",
         "Laravel",
-        "PHP"
+        "PHP",
+        "C#"
     ],
 
     building: [
@@ -43,7 +44,8 @@ const souyan = {
         "SkyFlix",
         "RuLang",
         "ToDo-List",
-        "SoLMS"
+        "SoLMS",
+        "Varestta"
     ]
 };
 
@@ -58,6 +60,7 @@ console.log("Welcome to my GitHub.");
 | **Conclave** | Minecraft plugin development |
 | **SkyFlix** | Software project development |
 | **SoLMS** | Building and experimenting with fullstack |
+| **Varestta** | Game development |
 
 ### `> tech stack`
 
